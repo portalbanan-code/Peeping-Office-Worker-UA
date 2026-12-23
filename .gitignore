@@ -1,0 +1,13 @@
+# Архіви для гравців зберігаються у GitHub Releases.
+*.zip
+*.bundle
+*.exe
+*.log
+.env*
+.work/
+backup*/
+original/
+build/
+texts/
+Thumbs.db
+.DS_Store

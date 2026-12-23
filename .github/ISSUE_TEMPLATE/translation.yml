@@ -1,0 +1,41 @@
+name: Помилка в українізаторі
+description: Розкажіть про неточність у діалозі, проблему з текстом або встановленням.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Дякуємо за допомогу! Звіт публічний. Уникайте спойлерів у заголовку та приберіть зі знімків особисті дані.
+  - type: dropdown
+    id: category
+    attributes:
+      label: Що сталося?
+      options:
+        - Неточність у перекладі або звертанні
+        - Одруківка чи граматична помилка
+        - Текст обрізається або накладається
+        - Проблема зі встановленням чи оновленням
+        - Інше
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Версії гри та українізатора
+      placeholder: Гра 1.3.2, збірка 27593693, переклад 2.1
+  - type: textarea
+    id: context
+    attributes:
+      label: Де виникла проблема і як її відтворити?
+      description: Для діалогу вкажіть сцену, хто до кого звертається, проблемний рядок і попередню репліку.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Як пропонуєте виправити?
+      description: Можна запропонувати природніший варіант репліки.
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Знімок екрана та роздільність
+      description: Якщо проблема з версткою, додайте фрагмент із текстом та вкажіть роздільність екрана.
