@@ -21,7 +21,7 @@ body:
     id: versions
     attributes:
       label: Версії гри та українізатора
-      placeholder: Гра 1.4.0, збірка 27644501, переклад 2.2
+      placeholder: Гра 1.4.1, збірка 27727616, переклад 2.3
   - type: textarea
     id: context
     attributes:
